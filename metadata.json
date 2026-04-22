@@ -1,0 +1,6 @@
+{
+  "name": "Neon Stream Snake",
+  "description": "A dark neon-themed arcade experience combining a classic Snake game with an integrated AI-inspired music player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
